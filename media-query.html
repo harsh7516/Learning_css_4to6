@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @media (min-width: 320px) and (max-width : 767px) {
+            body{
+                font-size: 20px;
+                background: black;
+            }
+            p{
+                display: none;
+
+            }
+            h1,h3{
+                color: yellow;
+                text-shadow: 2px 3px 4px red;
+            }
+            .img1{
+                display: none;
+            }
+        }
+
+        @media (min-width: 768px) {
+            body{
+                background-color: green;
+            }
+
+        }
+d
+        /* from 1024px and up */
+        @media (min-width: 1024px) and (max-width: 1224px){
+           body {
+            background-color: pink;
+           }
+        }
+        
+        /* from 850px and up, until 950px */
+        @media (min-width: 850px) and (max-width: 950px) {
+            body {
+                background-color: orange;
+            }
+            h1,h3{
+                color: aqua;
+                font-size: 100px;
+            }
+            .img1{
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vel, suscipit molestias. Excepturi, odit at cupiditate repudiandae, magnam ratione explicabo ipsa iste voluptas veritatis itaque. Nulla eaque aut deleniti ipsam quas.</p>
+
+    <h1>CSS Media Queries</h1>
+    <p>bakground will chage according to the viewport width change</p> <br> <br>
+    <img class="img1" src="images/beach.jpg" alt="social">
+
+    <h3>Smartphones - <span class="details">from and up</span>(min-width: 320px)</h3>
+
+    <p>BLUE</p>
+    <br>
+
+    <h3>Tablets, ipads (portrait) - <span class="details">from 768px and up</span>(min-width: 768px)</h3>
+
+    <p>GREEN</p>
+    <br>
+</body>
+</html>

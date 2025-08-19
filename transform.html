@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+        }
+        .box{
+            background-color: cornflowerblue;
+            border: 3px solid black;
+            height: 200px;
+            width: 200px;
+            margin: 20px;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            transition: transform 1s ease;
+        }
+        .box1:hover{
+            transform: translate(125px,125px);
+        }
+        .box2:hover{
+            transform: translateX(170px);
+        }
+        .box3:hover{
+            transform: translate(220px);
+        }
+        .box4:hover{
+            transform: rotateX(90deg);
+        }
+        .box5:hover{
+            transform: skewX(20deg);
+        }
+        .box6:hover{
+            transform: skewY(20deg);
+        }
+        .box7:hover{
+            transform: skew(20deg,20deg);
+        }
+        .box8:hover{
+            transform: scale(2);
+        }
+        .box9:hover{
+            transform: scale(1) rotate(90deg) translateX(100px);
+        }
+        .img-wrap{
+            height: 300px;
+            width: 290px;
+            border: 2px solid red;
+            position: relative;
+            overflow: hidden;
+
+        }
+        .inner-img{
+            width: 100%;
+            height: 100%;
+            transition: 3s;
+        }
+        .inner-img:hover{
+            transform: scale(1.5);
+        }
+        .img-wrap2{
+            height: 300px;
+            width: 290px;
+            border: 2px solid red;
+            position: relative;
+            overflow: hidden;
+
+        }
+        .inner-img2{
+            width: 100%;
+            height: 100%;
+            transition: 3s ease-in-out;
+        }
+        .inner-img2:hover{
+            transform: scale(-1.5);
+        }
+        .img-wrap3{
+            height: 300px;
+            width: 290px;
+            border: 2px solid red;
+            position: relative;
+            overflow: hidden;
+
+        }
+        .inner-img3{
+            width: 100%;
+            height: 100%;
+            transition: 3s;
+        }
+        .inner-img3:hover{
+            transform: scale(2);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box box1">Translate X & Y</div>
+        <div class="box box2">Translate X </div>
+        <div class="box box3">Translate  Y</div>
+        <div class="box box4">Rotate</div>
+        <div class="box box5">skewX</div>
+        <div class="box box6">skewY</div>
+        <div class="box box7">skew</div>
+        <div class="box box8">Translate X & Y</div>
+        <div class="box box9">multiple</div>
+    </div>
+
+    <div class="img-wrap">
+        <img src="images/shadow.png" class="inner-img" alt="">
+    </div>
+    <div class="img-wrap2">
+        <img src="images/shadow.png" class="inner-img2" alt="">
+    </div>
+    <div class="img-wrap3">
+        <img src="images/shadow.png" class="inner-img3" alt="">
+    </div>
+</body>
+</html>

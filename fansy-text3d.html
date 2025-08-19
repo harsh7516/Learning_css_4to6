@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .text-container{
+
+            display: flex;
+            justify-content: center;
+            letter-spacing: 4px;
+            font-weight: 900;
+            font-size: 70px;
+            perspective: 100px;
+        }
+        .text-container > b{
+            height: 80px;
+
+            background: linear-gradient(to right, black, red);
+            background-clip: text;
+            color: transparent;
+            transform-origin: top;
+            transform: rotateX(-85deg);
+            animation: getUP 3s infinite;
+            
+        }
+        .text-container > b:nth-child(1)
+        {
+            animation-delay: 0s;
+        }
+
+        .text-container > b:nth-child(2){animation-delay: 0.20s;}
+        .text-container > b:nth-child(3){animation-delay: 0.40s;}
+        .text-container > b:nth-child(4){animation-delay: 0.60s;}
+        .text-container > b:nth-child(5){animation-delay: 0.80s;}
+        .text-container > b:nth-child(6){animation-delay: 1s;}
+        .text-container > b:nth-child(7){animation-delay: 1.5s;}
+        
+        @keyframes getUP{
+            from{transform: rotateX(-85deg);}
+            10%,40%,60%{transform: rotateX(-0);}
+            80%, to{transform: rotateX(-85deg);}
+        }
+
+        .img{
+            height: 150px;
+            animation: image;
+            transform: rotate(left);
+            transform-origin: left;
+        }
+        @keyframe image{ 
+             0%{transform: rotateX(7deg);}
+                100%(transform: rotatex(-7deg))
+                
+        }
+
+
+    </style>t
+</head>
+<body>
+ <div class="text-container">
+    <b>H</b> <b>A</b> <b>R</b> <b>S</b> <b>H</b> <b>A</b> <b>D</b>
+ </div>
+
+
+    <img class="img" src="images/card.jpg" alt="">
+
+</body>
+</html>
